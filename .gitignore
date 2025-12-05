@@ -1,0 +1,7 @@
+.env
+.venv
+uv.lock
+.python-version
+__pycache__/
+*.pyc
+uv 2.lock
